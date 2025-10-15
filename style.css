@@ -1,0 +1,258 @@
+@font-face {
+  font-family: f1;
+  src: url(/fonts/Deluxe.ttf);
+}
+@font-face {
+  font-family: f2;
+  src: url(/fonts/Moonhouse-yE5M.ttf);
+}
+@font-face {
+  font-family: f3;
+  src: url(/fonts/Ndot-55-DoenNkNm.ttf);
+}
+@font-face {
+  font-family: f4;
+  src: url(/fonts/HelveticaNowDisplay-Light_M4nzWhve6k_k7HolyzL10.woff2);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .outer {
+  position: relative;
+  height: 650px;
+  width: 1050px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .outer .page1 {
+  position: relative;
+  height: 600px;
+  width: 1000px;
+  background: linear-gradient(to right, #232526, #414345);
+  overflow: hidden;
+  clip-path: path("M 20,80 L 120,80 A 20,20,0,0,0 140,60 L 140,20 A 20,20,0,0,1 160,0 L 600,0 A 20,20,0,0,1 620,20 L 620,60 A 20,20,0,0,0 640,80 L 980,80 A 20,20,0,0,1 1000,100 L 1000,380 A 20,20,0,0,1 980,400 L 800,400 A 20,20,0,0,0 780,420 L 780,580 A 20,20,0,0,1 760,600 L 20,600 A 20,20,0,0,1 0,580 L 0,100 A 20,20,0,0,1 20,80 Z");
+}
+main .outer .page1 img {
+  width: 65%;
+  position: absolute;
+  left: 15vw;
+  top: 3vw;
+  z-index: 1;
+}
+main .outer .page1 h1 {
+  font-family: f1;
+  font-size: 20vw;
+  color: #545558;
+  position: absolute;
+  top: 8vw;
+  left: 3vw;
+  z-index: 0;
+}
+main .outer .page1 .text {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 30vw;
+  left: 2vw;
+}
+main .outer .page1 h2 {
+  font-family: f1;
+  color: aliceblue;
+  font-size: 4vw;
+  line-height: 3vw;
+}
+main .outer .cn {
+  position: absolute;
+  font-size: 2.7vw;
+  color: white;
+  font-family: f1;
+  top: 2vw;
+  left: 1.1vw;
+  padding: 16px 10px;
+  border-radius: 22px;
+  background: linear-gradient(to left, #232526, #414345);
+}
+main .outer .right {
+  position: absolute;
+  display: flex;
+  top: 1.9vw;
+  right: 1.9vw;
+  align-items: center;
+  gap: 0.8vw;
+}
+main .outer .right i {
+  color: white;
+  padding: 1.5vw;
+  font-size: 2vw;
+  border-radius: 30%;
+  background: linear-gradient(to left, #232526, #414345);
+}
+main .outer .right .mail {
+  padding: 1vw;
+  display: flex;
+  background: linear-gradient(to left, #232526, #414345);
+  align-items: center;
+  justify-content: center;
+  gap: 1vw;
+  border-radius: 20px;
+}
+main .outer .right .mail i {
+  background: none !important;
+  padding: 0.5vw !important;
+  background-color: aliceblue !important;
+  color: #232526;
+}
+main .outer .right .mail h1 {
+  font-size: 2vw;
+  font-family: f1;
+  color: white;
+}
+main .outer .bottom {
+  height: 200px;
+  width: 200px;
+  position: absolute;
+  bottom: 1.4vw;
+  right: 2.7vw;
+  background: linear-gradient(to left, #232526, #414345);
+  clip-path: path("M 20,0 L 100,0 A 20,20,0,0,1 120,20 L 120,40 A 20,20,0,0,0 140,60 L 180,60 A 20,20,0,0,1 200,80 L 200,180 A 20,20,0,0,1 180,200 L 20,200 A 20,20,0,0,1 0,180 L 0,20 A 20,20,0,0,1 20,0 Z");
+  overflow: hidden;
+}
+main .outer .bottom img {
+  width: 90%;
+  position: absolute;
+  top: 4vw;
+  left: -3vw;
+}
+main .outer .bottom h1 {
+  position: absolute;
+  font-family: f1;
+  top: 10vw;
+  left: 6.5vw;
+  color: azure;
+  font-size: 0.8vw;
+  text-transform: uppercase;
+}
+main .outer .bottom h2 {
+  position: absolute;
+  font-family: f1;
+  top: 11.2vw;
+  left: 6.5vw;
+  color: azure;
+  font-size: 0.8vw;
+  text-transform: uppercase;
+}
+main .outer .arrow {
+  position: absolute;
+  right: 2.6vw;
+  bottom: 11.4vw;
+  background: linear-gradient(to right, #232526, #414345);
+  padding: 1.3vw 0.8vw;
+  border-radius: 15px;
+}
+main .outer .arrow i {
+  color: black;
+  background-color: azure;
+  padding: 5px 5px;
+  border-radius: 6px;
+  font-size: 1vw;
+}
+main .outer .c1 {
+  height: 8px;
+  width: 8px;
+  background-color: azure;
+  position: absolute;
+  border-radius: 50%;
+  right: 17vw;
+}
+main .outer .l1 {
+  height: 1px;
+  width: 60px;
+  right: 13vw;
+  background-color: aliceblue;
+  position: absolute;
+  border-radius: 2px;
+}
+main .outer .t1 {
+  position: absolute;
+  right: 8.1vw;
+}
+main .outer .t1 h2 {
+  text-transform: uppercase;
+  color: aliceblue;
+  font-size: 0.9vw;
+  font-family: f1;
+}
+main .outer .c2 {
+  height: 8px;
+  width: 8px;
+  background-color: azure;
+  position: absolute;
+  border-radius: 50%;
+  right: 43vw;
+  top: 27.76vw;
+}
+main .outer .l2 {
+  height: 1px;
+  width: 60px;
+  right: 43vw;
+  top: 28vw;
+  background-color: aliceblue;
+  position: absolute;
+  border-radius: 2px;
+}
+main .outer .t2 {
+  position: absolute;
+  right: 48.1vw;
+  top: 27.5vw;
+}
+main .outer .t2 h2 {
+  text-transform: uppercase;
+  color: aliceblue;
+  font-size: 0.9vw;
+  font-family: f1;
+}
+main .outer .c3 {
+  height: 8px;
+  width: 8px;
+  background-color: azure;
+  position: absolute;
+  border-radius: 50%;
+  right: 45vw;
+  top: 10.76vw;
+}
+main .outer .l3 {
+  height: 1px;
+  width: 60px;
+  right: 45vw;
+  top: 11vw;
+  background-color: aliceblue;
+  position: absolute;
+  border-radius: 2px;
+}
+main .outer .t3 {
+  position: absolute;
+  right: 50vw;
+  top: 10.5vw;
+}
+main .outer .t3 h2 {
+  text-transform: uppercase;
+  color: aliceblue;
+  font-size: 0.9vw;
+  font-family: f1;
+}/*# sourceMappingURL=style.css.map */
